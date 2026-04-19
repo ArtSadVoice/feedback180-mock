@@ -1,0 +1,16 @@
+[
+  {
+    "project_id": "mock-demo",
+    "ts": "2026-04-19T09:00:00",
+    "pass": 7, "fail": 1, "skip": 0,
+    "duration": 42,
+    "trigger": "mock-run"
+  },
+  {
+    "project_id": "mock-demo",
+    "ts": "2026-04-19T11:30:00",
+    "pass": 8, "fail": 0, "skip": 0,
+    "duration": 38,
+    "trigger": "mock-run"
+  }
+]

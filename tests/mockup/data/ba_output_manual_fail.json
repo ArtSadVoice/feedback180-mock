@@ -1,0 +1,36 @@
+{
+  "feature_name": "MOCK Manual — With Failures",
+  "ts_order": ["TS-01", "TS-02", "TS-03"],
+  "ts_data": {
+    "TS-01": {
+      "desc": "Login & Authentication",
+      "counts": { "pass": 4, "fail": 0, "not-start": 0, "block": 0 },
+      "test_cases": [
+        { "id": "TC-001", "name": "Login with valid credentials", "status": "pass" },
+        { "id": "TC-002", "name": "Login with invalid password", "status": "pass" },
+        { "id": "TC-003", "name": "Logout successfully", "status": "pass" },
+        { "id": "TC-004", "name": "Session timeout redirect", "status": "pass" }
+      ]
+    },
+    "TS-02": {
+      "desc": "Data Masking Rules",
+      "counts": { "pass": 2, "fail": 2, "not-start": 0, "block": 0 },
+      "test_cases": [
+        { "id": "TC-005", "name": "Mask national ID (13 digits)", "status": "pass" },
+        { "id": "TC-006", "name": "Mask phone number", "status": "pass" },
+        { "id": "TC-007", "name": "Mask SSN with special characters", "status": "fail" },
+        { "id": "TC-008", "name": "Partial mask on numeric fields", "status": "fail" }
+      ]
+    },
+    "TS-03": {
+      "desc": "Report Export",
+      "counts": { "pass": 2, "fail": 1, "not-start": 1, "block": 0 },
+      "test_cases": [
+        { "id": "TC-009", "name": "Export PDF report", "status": "pass" },
+        { "id": "TC-010", "name": "Export Excel summary", "status": "pass" },
+        { "id": "TC-011", "name": "Masked fields hidden in export", "status": "fail" },
+        { "id": "TC-012", "name": "Bulk export performance test", "status": "not-start" }
+      ]
+    }
+  }
+}

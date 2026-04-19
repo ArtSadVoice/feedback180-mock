@@ -1,0 +1,32 @@
+{
+  "project": "MOCK — Demo Pipeline",
+  "project_id": "mock-demo",
+  "project_type": "full-pipeline",
+  "team": [
+    {
+      "name": "Wanaphong",
+      "email": "wanaphong.phu@gmail.com",
+      "role": "QA Lead"
+    }
+  ],
+  "email": {
+    "to": [
+      {
+        "name": "Wanaphong",
+        "email": "wanaphong.phu@gmail.com",
+        "role": "QA Lead"
+      }
+    ],
+    "cc": [],
+    "sender_name": "F180 QA Hub",
+    "subject_template": "[{result}] UAT Report — {project} | {date} | Pass Rate {pass_rate}%"
+  },
+  "slack_webhook": "",
+  "slack_channel": "#qa-reports",
+  "smtp": {
+    "host": "smtp.gmail.com",
+    "port": 587,
+    "user": "wanaphong.phu@gmail.com",
+    "password": "pdiy ydvt cabe aile"
+  }
+}

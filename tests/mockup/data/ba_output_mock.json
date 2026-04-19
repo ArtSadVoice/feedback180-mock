@@ -1,0 +1,34 @@
+{
+  "feature_name": "BAY VoCSurvey — Mock",
+  "ts_order": ["TS-01", "TS-02", "TS-03"],
+  "ts_data": {
+    "TS-01": {
+      "desc": "Survey Flow",
+      "counts": { "pass": 4, "fail": 0, "not-start": 0, "block": 0 },
+      "test_cases": [
+        { "id": "TC-001", "name": "Open survey page", "status": "pass" },
+        { "id": "TC-002", "name": "Answer Q1 single choice", "status": "pass" },
+        { "id": "TC-003", "name": "Answer Q2 multi choice", "status": "pass" },
+        { "id": "TC-004", "name": "Submit survey", "status": "pass" }
+      ]
+    },
+    "TS-02": {
+      "desc": "Validation",
+      "counts": { "pass": 2, "fail": 1, "not-start": 0, "block": 0 },
+      "test_cases": [
+        { "id": "TC-005", "name": "Required field validation", "status": "pass" },
+        { "id": "TC-006", "name": "Empty submit blocked", "status": "pass" },
+        { "id": "TC-007", "name": "Special char in text field", "status": "fail" }
+      ]
+    },
+    "TS-03": {
+      "desc": "Thank You Page",
+      "counts": { "pass": 2, "fail": 0, "not-start": 1, "block": 0 },
+      "test_cases": [
+        { "id": "TC-008", "name": "Thank you page shown", "status": "pass" },
+        { "id": "TC-009", "name": "Back button behaviour", "status": "pass" },
+        { "id": "TC-010", "name": "Coupon code display", "status": "not-start" }
+      ]
+    }
+  }
+}
